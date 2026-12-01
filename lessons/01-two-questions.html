@@ -130,6 +130,8 @@ p(Y, A \mid h) \;=\; \underbrace{p(A \mid h)}_{\text{policy：该做什么}} \;\
 <li>WAM 在训练或推理时把两半<strong>绑在一起</strong>学，但最后交出去的是动作。</li>
 </ul>
 <p>第 2 讲 Slide 72 把这三种问法叫 action query、world query、joint query，并提醒：<em>"Joint behavior modeling does not by itself choose the best action."</em>（<code>materials/text/lecture-02-interactive-deck.md</code> 第 958–964 行）。</p>
+<p><img alt="一个公式串起三者：p(Y, A | h) = p(A | h) · p(Y | h, A)" src="../figures/01-two-questions-chain.png" />
+<em>图 1-1 · p(Y, A | h) 拆成 policy 和世界模型两半，WAM 把两半绑在一起学</em></p>
 <h3 id="3">第 3 步：评价标准不同，所以身份不同</h3>
 <p>区分世界模型和 WAM，最简单的办法是问：<strong>它好不好，看什么？</strong></p>
 <ul>

@@ -159,6 +159,8 @@ footer{max-width:860px;margin:0 auto;padding:0 16px 40px;color:var(--mute);font-
 <p>视频真正去噪 2 次，动作去噪 4 次，记作 <strong>2v4a</strong>（<a href="https://wikieden.github.io/reading-gr00t2/lessons/02-architecture.html">gr00t2 讲义第 2 章</a>）。不同本体用不同配置：Dexter 2v2a，YAM 2v4a，G1 的 Turbo 模式降到 1v2a。</p>
 <p><strong>为什么 cached 便宜</strong>：attention 里，视频 token 是被看的一方（Key、Value）。视频不变时，它的 K、V 不用重算，只需要让几十个动作 token 当查询方（Query）去看它们。</p>
 <p><strong>一句话</strong>：一个塔内部也能分快慢，靠的是复用视频的 K/V。</p>
+<p><img alt="GR00T 2 的 2v4a：一次决策里 4 步去噪，视频只算 2 次" src="../figures/06-slow-fast-2v4a.png" />
+<em>图 6-1 · GR00T 2 一次决策的 4 步去噪：两步 joint、两步 cached</em></p>
 <h3 id="2026-11-20_1">第四步：粗算省了多少（2026-11-20）</h3>
 <p><strong>例子</strong>（编的数，只看量级）：视频 4000 个 token，动作 32 个。粗略假设一次 joint 的代价正比于要重算的 token 数（4032），一次 cached 只重算动作（32）。</p>
 <table>

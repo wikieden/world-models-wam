@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">RoboLab-120 上的几个开放 WAM：差距要先和误差线比</text>
+<text x="16.0" y="310.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#6b7280" text-anchor="start" font-weight="normal">Praxis-1 46.2%（1200 回合）；FLUX 3 Action 约 42–43%（页面内数字不一致）；Cosmos3-Nano-Policy 36.8%（二手）。读榜先算误差线，再问谁跑的。</text>
+<text x="290.0" y="96.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="end" font-weight="normal">Praxis-1（27B MoE）</text>
+<rect x="300.0" y="70.0" width="443.5" height="40.0" rx="4" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.85"/>
+<text x="749.5" y="96.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">46.2%</text>
+<text x="290.0" y="156.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="end" font-weight="normal">FLUX 3 Action（7B）</text>
+<rect x="300.0" y="130.0" width="408.0" height="40.0" rx="4" fill="#ea580c" stroke="none" stroke-width="1.4" opacity="0.55"/>
+<text x="714.0" y="156.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">约 42.5%</text>
+<text x="290.0" y="216.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="end" font-weight="normal">Cosmos3-Nano-Policy（16B）</text>
+<rect x="300.0" y="190.0" width="353.3" height="40.0" rx="4" fill="#6b7280" stroke="none" stroke-width="1.4" opacity="0.55"/>
+<text x="659.3" y="216.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">36.8%（二手）</text>
+</svg>

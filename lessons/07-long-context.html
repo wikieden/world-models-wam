@@ -152,6 +152,8 @@ footer{max-width:860px;margin:0 auto;padding:0 16px 40px;color:var(--mute);font-
 </table>
 <p>注意 107.4 ms 是在<strong>单张消费级显卡</strong>上，比 DreamZero 的两块 GB200 便宜得多。因果结构加 KV 缓存是关键：历史只算一次。</p>
 <p><strong>一句话</strong>：因果预训练让历史能缓存，记忆拉长了，延迟没炸。</p>
+<p><img alt="Long-WAM：上下文从 0 拉到 19.2 秒，成功率 63.3% → 78.7%" src="../figures/07-long-context-longwam.png" />
+<em>图 7-1 · Long-WAM 上下文从 0 到 19.2 秒时的成功率</em></p>
 <h3 id="2026-11-20_2">第五步：长上下文之外的另一条路（2026-11-20）</h3>
 <p>19 秒对"叠一件衣服"可能够，对"收拾一整间房"不够。更长的记忆有另一条路：不靠堆视频帧，而是把过去<strong>压成符号</strong>。</p>
 <ul>

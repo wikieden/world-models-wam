@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">GR00T 2 的 2v4a：一次决策里 4 步去噪，视频只算 2 次</text>
+<text x="16.0" y="290.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#6b7280" text-anchor="start" font-weight="normal">joint 步视频、状态、动作一起算；cached 步只更新几十个动作 token，复用上一次视频的 K/V。视频去噪 2 次、动作 4 次，所以叫 2v4a。</text>
+<text x="195.0" y="70.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="bold">第 0 步：joint</text>
+<rect x="120.0" y="84.0" width="150.0" height="50.0" rx="4" fill="#7c3aed" stroke="#7c3aed" stroke-width="1" opacity="0.6"/>
+<text x="195.0" y="114.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#fff" text-anchor="middle" font-weight="normal">视频 + 状态</text>
+<rect x="120.0" y="146.0" width="150.0" height="30.0" rx="4" fill="#16a34a" stroke="none" stroke-width="1.4" opacity="0.75"/>
+<text x="195.0" y="166.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#fff" text-anchor="middle" font-weight="normal">动作</text>
+<text x="375.0" y="70.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="bold">第 1 步：cached</text>
+<rect x="300.0" y="84.0" width="150.0" height="50.0" rx="4" fill="#f3f4f6" stroke="#7c3aed" stroke-width="1" stroke-dasharray="4 3" opacity="1"/>
+<text x="375.0" y="114.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal">复用 K/V</text>
+<rect x="300.0" y="146.0" width="150.0" height="30.0" rx="4" fill="#16a34a" stroke="none" stroke-width="1.4" opacity="0.75"/>
+<text x="375.0" y="166.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#fff" text-anchor="middle" font-weight="normal">动作</text>
+<line x1="270.0" y1="109.0" x2="302.0" y2="109.0" stroke="#7c3aed" stroke-width="1.2" stroke-dasharray="4 3"/>
+<polygon points="302.0,109.0 294.1,113.2 294.1,104.8" fill="#7c3aed" stroke="#7c3aed" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="555.0" y="70.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="bold">第 2 步：joint</text>
+<rect x="480.0" y="84.0" width="150.0" height="50.0" rx="4" fill="#7c3aed" stroke="#7c3aed" stroke-width="1" opacity="0.6"/>
+<text x="555.0" y="114.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#fff" text-anchor="middle" font-weight="normal">视频 + 状态</text>
+<rect x="480.0" y="146.0" width="150.0" height="30.0" rx="4" fill="#16a34a" stroke="none" stroke-width="1.4" opacity="0.75"/>
+<text x="555.0" y="166.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#fff" text-anchor="middle" font-weight="normal">动作</text>
+<text x="735.0" y="70.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="bold">第 3 步：cached</text>
+<rect x="660.0" y="84.0" width="150.0" height="50.0" rx="4" fill="#f3f4f6" stroke="#7c3aed" stroke-width="1" stroke-dasharray="4 3" opacity="1"/>
+<text x="735.0" y="114.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal">复用 K/V</text>
+<rect x="660.0" y="146.0" width="150.0" height="30.0" rx="4" fill="#16a34a" stroke="none" stroke-width="1.4" opacity="0.75"/>
+<text x="735.0" y="166.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#fff" text-anchor="middle" font-weight="normal">动作</text>
+<line x1="630.0" y1="109.0" x2="662.0" y2="109.0" stroke="#7c3aed" stroke-width="1.2" stroke-dasharray="4 3"/>
+<polygon points="662.0,109.0 654.1,113.2 654.1,104.8" fill="#7c3aed" stroke="#7c3aed" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="100.0" y="114.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2937" text-anchor="end" font-weight="normal">视频</text>
+<text x="100.0" y="166.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2937" text-anchor="end" font-weight="normal">动作</text>
+<text x="450.0" y="220.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal">不同本体配置不同：Dexter 2v2a，YAM 2v4a，G1 Turbo 1v2a</text>
+</svg>

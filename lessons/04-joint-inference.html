@@ -129,6 +129,8 @@ footer{max-width:860px;margin:0 auto;padding:0 16px 40px;color:var(--mute);font-
 <p>DreamZero 的做法：执行完一块动作，相机拍到真实画面，用它的 VAE 编码<strong>替换</strong> KV cache 里对应的预测帧。下一块以真实画面为条件，等于每块都睁一次眼。</p>
 <p>其他流派对付同一个问题的办法（调研报告 §4 第 5 条）：V-JEPA 2-AC 训练时加 rollout loss、GameNGen 给条件帧加噪、MPC 每步重规划。</p>
 <p><strong>一句话</strong>：预测的画面只活一块，执行完就换成真的。</p>
+<p><img alt="推理：每块用真实观测重新锚定，边执行边算下一块" src="../figures/04-joint-inference-anchor.png" />
+<em>图 4-1 · 边执行边算下一块，每块的起点换成真实观测</em></p>
 <h3 id="vla-2026-11-20">第五步：异步执行和平滑，以及和 VLA 比（2026-11-20）</h3>
 <ul>
 <li><strong>异步</strong>：机器人执行当前动作块的同时，GPU 已经在算下一块，两者重叠；</li>

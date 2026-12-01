@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">世界模型的四种用法：开销放在哪里，速度差几个数量级</text>
+<text x="16.0" y="320.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#6b7280" text-anchor="start" font-weight="normal">A 把世界模型的开销挪到训练时；B 每一步都展开很多候选未来，最慢；C 和动作一起去噪，居中；D 持续生成画面，产出的是世界本身。</text>
+<text x="115.0" y="64.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="bold">用法</text>
+<text x="330.0" y="64.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="bold">推理时世界模型做什么</text>
+<text x="560.0" y="64.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="bold">典型速度</text>
+<text x="780.0" y="64.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="bold">代表</text>
+<rect x="40.0" y="76.0" width="150.0" height="40.0" rx="4" fill="#16a34a" stroke="none" stroke-width="1.4" opacity="0.35"/>
+<text x="115.0" y="100.7" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">A 离线想象</text>
+<rect x="200.0" y="76.0" width="260.0" height="40.0" rx="4" fill="#6b7280" stroke="none" stroke-width="1.4" opacity="0.12"/>
+<text x="330.0" y="100.3" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">不跑</text>
+<rect x="470.0" y="76.0" width="180.0" height="40.0" rx="4" fill="#16a34a" stroke="none" stroke-width="1.4" opacity="0.15"/>
+<text x="560.0" y="100.3" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">和 VLA 一样（最高约 50 Hz）</text>
+<rect x="660.0" y="76.0" width="220.0" height="40.0" rx="4" fill="#6b7280" stroke="none" stroke-width="1.4" opacity="0.08"/>
+<text x="770.0" y="100.1" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#1f2937" text-anchor="middle" font-weight="normal">Dreamer</text>
+<rect x="40.0" y="126.0" width="150.0" height="40.0" rx="4" fill="#dc2626" stroke="none" stroke-width="1.4" opacity="0.35"/>
+<text x="115.0" y="150.7" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">B 在线规划</text>
+<rect x="200.0" y="126.0" width="260.0" height="40.0" rx="4" fill="#6b7280" stroke="none" stroke-width="1.4" opacity="0.12"/>
+<text x="330.0" y="150.3" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">展开很多候选未来</text>
+<rect x="470.0" y="126.0" width="180.0" height="40.0" rx="4" fill="#dc2626" stroke="none" stroke-width="1.4" opacity="0.15"/>
+<text x="560.0" y="150.3" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">每个动作几秒到几分钟</text>
+<rect x="660.0" y="126.0" width="220.0" height="40.0" rx="4" fill="#6b7280" stroke="none" stroke-width="1.4" opacity="0.08"/>
+<text x="770.0" y="150.1" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#1f2937" text-anchor="middle" font-weight="normal">MuZero、V-JEPA 2-AC</text>
+<rect x="40.0" y="176.0" width="150.0" height="40.0" rx="4" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.35"/>
+<text x="115.0" y="200.7" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">C 直接出动作</text>
+<rect x="200.0" y="176.0" width="260.0" height="40.0" rx="4" fill="#6b7280" stroke="none" stroke-width="1.4" opacity="0.12"/>
+<text x="330.0" y="200.3" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">和动作一起去噪</text>
+<rect x="470.0" y="176.0" width="180.0" height="40.0" rx="4" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.15"/>
+<text x="560.0" y="200.3" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">7–24 Hz</text>
+<rect x="660.0" y="176.0" width="220.0" height="40.0" rx="4" fill="#6b7280" stroke="none" stroke-width="1.4" opacity="0.08"/>
+<text x="770.0" y="200.1" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#1f2937" text-anchor="middle" font-weight="normal">DreamZero、GR00T 2</text>
+<rect x="40.0" y="226.0" width="150.0" height="40.0" rx="4" fill="#7c3aed" stroke="none" stroke-width="1.4" opacity="0.35"/>
+<text x="115.0" y="250.7" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">D 交互模拟</text>
+<rect x="200.0" y="226.0" width="260.0" height="40.0" rx="4" fill="#6b7280" stroke="none" stroke-width="1.4" opacity="0.12"/>
+<text x="330.0" y="250.3" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">持续生成帧</text>
+<rect x="470.0" y="226.0" width="180.0" height="40.0" rx="4" fill="#7c3aed" stroke="none" stroke-width="1.4" opacity="0.15"/>
+<text x="560.0" y="250.3" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="normal">20–24 fps</text>
+<rect x="660.0" y="226.0" width="220.0" height="40.0" rx="4" fill="#6b7280" stroke="none" stroke-width="1.4" opacity="0.08"/>
+<text x="770.0" y="250.1" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#1f2937" text-anchor="middle" font-weight="normal">Genie 3、GameNGen</text>
+</svg>

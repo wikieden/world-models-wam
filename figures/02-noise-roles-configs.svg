@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">同一个网络，挖哪里就答哪里：两个旋钮决定四种角色</text>
+<text x="16.0" y="330.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#6b7280" text-anchor="start" font-weight="normal">上下文（历史帧、指令、本体状态）永远干净。未来视频和动作各自取“干净”或“加噪”，再加“动作缺失”：四种配置，四种角色。部署用配置 3。</text>
+<text x="90.0" y="66.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">配置</text>
+<text x="220.0" y="66.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">未来视频</text>
+<text x="360.0" y="66.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">动作</text>
+<text x="620.0" y="66.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">角色</text>
+<rect x="60.0" y="78.0" width="60.0" height="42.0" rx="4" fill="#16a34a" stroke="none" stroke-width="1.4" opacity="0.35"/>
+<text x="90.0" y="104.4" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<rect x="160.0" y="78.0" width="120.0" height="42.0" rx="4" fill="#dc2626" stroke="none" stroke-width="1.4" opacity="0.35"/>
+<text x="220.0" y="103.7" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">加噪</text>
+<rect x="300.0" y="78.0" width="120.0" height="42.0" rx="4" fill="#16a34a" stroke="none" stroke-width="1.4" opacity="0.15"/>
+<text x="360.0" y="103.7" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">干净</text>
+<rect x="460.0" y="78.0" width="320.0" height="42.0" rx="4" fill="#16a34a" stroke="none" stroke-width="1.4" opacity="0.2"/>
+<text x="620.0" y="103.7" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">世界模型 p(Y | h, a)</text>
+<rect x="60.0" y="130.0" width="60.0" height="42.0" rx="4" fill="#ea580c" stroke="none" stroke-width="1.4" opacity="0.35"/>
+<text x="90.0" y="156.4" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<rect x="160.0" y="130.0" width="120.0" height="42.0" rx="4" fill="#16a34a" stroke="none" stroke-width="1.4" opacity="0.15"/>
+<text x="220.0" y="155.7" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">干净</text>
+<rect x="300.0" y="130.0" width="120.0" height="42.0" rx="4" fill="#dc2626" stroke="none" stroke-width="1.4" opacity="0.35"/>
+<text x="360.0" y="155.7" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">加噪</text>
+<rect x="460.0" y="130.0" width="320.0" height="42.0" rx="4" fill="#ea580c" stroke="none" stroke-width="1.4" opacity="0.2"/>
+<text x="620.0" y="155.7" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">逆动力学 IDM</text>
+<rect x="60.0" y="182.0" width="60.0" height="42.0" rx="4" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.35"/>
+<text x="90.0" y="208.4" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<rect x="160.0" y="182.0" width="120.0" height="42.0" rx="4" fill="#dc2626" stroke="none" stroke-width="1.4" opacity="0.35"/>
+<text x="220.0" y="207.7" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">加噪</text>
+<rect x="300.0" y="182.0" width="120.0" height="42.0" rx="4" fill="#dc2626" stroke="none" stroke-width="1.4" opacity="0.35"/>
+<text x="360.0" y="207.7" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">加噪</text>
+<rect x="460.0" y="182.0" width="320.0" height="42.0" rx="4" fill="#2563eb" stroke="none" stroke-width="1.4" opacity="0.2"/>
+<text x="620.0" y="207.7" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">policy / WAM p(Y, A | h)</text>
+<rect x="60.0" y="234.0" width="60.0" height="42.0" rx="4" fill="#6b7280" stroke="none" stroke-width="1.4" opacity="0.35"/>
+<text x="90.0" y="260.4" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">4</text>
+<rect x="160.0" y="234.0" width="120.0" height="42.0" rx="4" fill="#dc2626" stroke="none" stroke-width="1.4" opacity="0.35"/>
+<text x="220.0" y="259.7" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">加噪</text>
+<rect x="300.0" y="234.0" width="120.0" height="42.0" rx="4" fill="#6b7280" stroke="none" stroke-width="1.4" opacity="0.15"/>
+<text x="360.0" y="259.7" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">缺失</text>
+<rect x="460.0" y="234.0" width="320.0" height="42.0" rx="4" fill="#6b7280" stroke="none" stroke-width="1.4" opacity="0.2"/>
+<text x="620.0" y="259.7" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">纯视频预测 p(Y | h)</text>
+</svg>

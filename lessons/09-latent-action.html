@@ -93,6 +93,8 @@ footer{max-width:860px;margin:0 auto;padding:0 16px 40px;color:var(--mute);font-
 </ul>
 <p>瓶颈窄，<span class="arithmatex">\(\tilde a\)</span> 就被迫只编码"发生了什么变化"。LAM 本质上是一个 VQ 化的逆动力学（IDM），只是不需要真实动作当标签。</p>
 <p><strong>一句话</strong>：一个表情装不下整张图，只装得下"变了什么"。</p>
+<p><img alt="隐动作模型 LAM：一条窄缝只装得下“变了什么”" src="../figures/09-latent-action-lam.png" />
+<em>图 9-1 · 隐动作模型：encoder 挤出窄瓶颈 ã，decoder 用前一帧和 ã 还原后一帧</em></p>
 <h3 id="genie-1-lawam-2026-11-20">第三步：Genie 1 和 LaWAM 的具体配置（2026-11-20）</h3>
 <table>
 <thead>

@@ -71,7 +71,7 @@ footer{max-width:860px;margin:0 auto;padding:0 16px 40px;color:var(--mute);font-
 <div class="layout"><nav class="side" aria-label="章节"><div class="h">世界模型与 WAM 流派</div><a href="index.html" class="cur">讲义目录</a><a href="01-two-questions.html"><span class="n">1</span>两个问题：做了会怎样 vs 该做什么</a><a href="02-noise-roles.html"><span class="n">2</span>加噪还是不加噪：一个网络当四种角色</a><a href="03-joint-training.html"><span class="n">3</span>联合生成怎么训练：一个 loss、一个权重、一张时间表</a><a href="04-joint-inference.html"><span class="n">4</span>联合生成怎么推理：少走几步、丢掉视频、用现实重新锚定</a><a href="05-imagine-or-not.html"><span class="n">5</span>推理时还要想象吗：训练时想象，推理时不想象</a><a href="06-slow-fast.html"><span class="n">6</span>慢想象、快动作：视频低频、动作高频</a><a href="07-long-context.html"><span class="n">7</span>记得更久：从 6 秒到 19 秒的上下文</a><a href="08-coupling-axis.html"><span class="n">8</span>耦合强度这条轴：P1 → P2 → P3 → P4 → 纯 VLA</a><a href="09-latent-action.html"><span class="n">9</span>隐动作：用无标签视频的桥</a><a href="10-five-schools.html"><span class="n">10</span>世界模型五派：在哪个空间预测</a><a href="11-four-uses.html"><span class="n">11</span>推理的四种用法：离线想象、在线规划、直接出动作、交互模拟</a><a href="12-landscape-2026.html"><span class="n">12</span>2026 年的 WAM 版图：开源模型和榜单</a><a href="13-choose-and-frontier.html"><span class="n">13</span>选型与前沿：场景 → 流派，以及还没解决的问题</a><a href="appendix-glossary.html">附录 · 缩写与术语表</a></nav><main>
 <h1 id="wam">世界模型与 WAM 流派 · 讲义目录</h1>
 <blockquote>
-<p>13 章 · 13 个动画（GIF + 可交互页面）· 14 张复习卡片（编号 C） · 覆盖 2026 年 11 月以前的世界模型与世界动作模型（WAM）主要流派</p>
+<p>13 章 · 13 个动画（GIF + 可交互页面） · 13 张静态图· 14 张复习卡片（编号 C） · 覆盖 2026 年 11 月以前的世界模型与世界动作模型（WAM）主要流派</p>
 </blockquote>
 <h2 id="_1">这本书讲什么</h2>
 <p>从"世界模型和 WAM 各回答什么问题"讲起：联合生成怎么用一个网络当世界模型、逆动力学和 policy 三种角色，怎么训练、怎么推理；再看 2026 年下半年的新进展（推理时不想象的 Fast-WAM、慢想象快动作的双频设计、长上下文、开源模型和公共榜单），最后把先想后做、借视频特征、辅助 loss、隐动作、世界模型五派放到同一张地图上，落到"什么场景选哪派"。</p>
@@ -84,6 +84,7 @@ footer{max-width:860px;margin:0 auto;padding:0 16px 40px;color:var(--mute);font-
 <ul>
 <li><strong>每章一个动画</strong>：GIF 嵌在讲义"动画演示"一节，同名 <code>.html</code> 打开就自动播放，点按钮可单步，目录见 <a href="../animations/index.html">animations/README.md</a>。</li>
 <li><strong>一次一小步</strong>：每个概念按"白话类比 → 公式（每个符号说清楚怎么读）→ 小数字算一遍"讲。</li>
+<li><strong>关键步骤配静态图</strong>：13 张图嵌在讲解里（图 N-1），数字照抄讲义正文：三者的公式关系、四种加噪配置、训练和推理流程、Fast-WAM 对照实验、2v4a 去噪日程、Long-WAM 上下文、耦合强度轴、隐动作瓶颈、五派、四种用法、RoboLab-120、选型五问。</li>
 <li><strong>对照原文</strong>：引用的课程讲义和论文标了本地文本的行号；新论文只读了摘要的、来自新闻或公司自报的数字都单独标注。</li>
 <li><strong>保留真实的学习过程</strong>：练习与作答记录里是学习时的原话、对错和点评。</li>
 <li><strong>术语不设门槛</strong>：缩写第一次出现就给英文全称并逐词解释，全书缩写见 <a href="../lessons/appendix-glossary.html">缩写与术语表</a>。</li>

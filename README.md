@@ -2,7 +2,7 @@
 
 **在线阅读：<https://wikieden.github.io/world-models-wam/>** · [讲义目录](https://wikieden.github.io/world-models-wam/lessons/index.html) · [全部动画](https://wikieden.github.io/world-models-wam/animations/index.html) · [复习卡片](https://wikieden.github.io/world-models-wam/review.html) · [全部讲义书](https://wikieden.github.io/ai-books/)
 
-> 13 章 · 13 个动画（GIF + 可交互页面）· 14 张复习卡片（编号 C） · 覆盖 2026 年 11 月以前的世界模型与世界动作模型（WAM）主要流派
+> 13 章 · 13 个动画（GIF + 可交互页面） · 13 张静态图· 14 张复习卡片（编号 C） · 覆盖 2026 年 11 月以前的世界模型与世界动作模型（WAM）主要流派
 
 ## 这本书讲什么
 
@@ -16,6 +16,7 @@
 
 - **每章一个动画**：GIF 嵌在讲义"动画演示"一节，同名 `.html` 打开就自动播放，点按钮可单步，目录见 [animations/README.md](https://wikieden.github.io/world-models-wam/animations/index.html)。
 - **一次一小步**：每个概念按"白话类比 → 公式（每个符号说清楚怎么读）→ 小数字算一遍"讲。
+- **关键步骤配静态图**：13 张图嵌在讲解里（图 N-1），数字照抄讲义正文：三者的公式关系、四种加噪配置、训练和推理流程、Fast-WAM 对照实验、2v4a 去噪日程、Long-WAM 上下文、耦合强度轴、隐动作瓶颈、五派、四种用法、RoboLab-120、选型五问。
 - **对照原文**：引用的课程讲义和论文标了本地文本的行号；新论文只读了摘要的、来自新闻或公司自报的数字都单独标注。
 - **保留真实的学习过程**：练习与作答记录里是学习时的原话、对错和点评。
 - **术语不设门槛**：缩写第一次出现就给英文全称并逐词解释，全书缩写见 [缩写与术语表](https://wikieden.github.io/world-models-wam/lessons/appendix-glossary.html)。

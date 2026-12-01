@@ -89,6 +89,8 @@ footer{max-width:860px;margin:0 auto;padding:0 16px 40px;color:var(--mute);font-
 <p><strong>例子</strong>（沿用第 2 章的数）：<span class="arithmatex">\(x_0=0.2\)</span>，<span class="arithmatex">\(\epsilon=1.0\)</span>，<span class="arithmatex">\(\tau=0.3\)</span> → <span class="arithmatex">\(x_\tau=0.44\)</span>。目标速度 <span class="arithmatex">\(=1.0-0.2=0.8\)</span>。网络如果猜 0.7，这一维的 loss 就是 <span class="arithmatex">\((0.7-0.8)^2=0.01\)</span>。</p>
 <p>为什么预测"速度"：推理时从纯噪声出发，沿着预测的速度<strong>反方向</strong>一步步走回去，就得到干净样本（第 4 章）。</p>
 <p><strong>一句话</strong>：糊一层雾，让网络猜雾的方向。</p>
+<p><img alt="训练一个样本：抽 τ、糊一层雾、让网络猜雾的方向" src="../figures/03-joint-training-sample.png" />
+<em>图 3-1 · 训练一个样本：取样本、抽 τ、加噪、预测速度、加权求 loss</em></p>
 <h3 id="loss2026-11-20">第二步：视频和动作一起进 loss（2026-11-20）</h3>
 <p>联合生成对视频 latent <span class="arithmatex">\(x^v\)</span> 和动作 <span class="arithmatex">\(x^a\)</span> <strong>各自</strong>加噪（各自的 <span class="arithmatex">\(\tau_v\)</span>、<span class="arithmatex">\(\tau_a\)</span>），然后一个网络同时预测两者的速度：</p>
 <div class="arithmatex">\[

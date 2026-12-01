@@ -92,6 +92,8 @@ footer{max-width:860px;margin:0 auto;padding:0 16px 40px;color:var(--mute);font-
 <li><strong>人类视频规模到了几十万到上百万小时</strong>：GR00T 2 40 万、Dyna-2 100 万以上、Liber-0 220 万。</li>
 </ul>
 <p><strong>一句话</strong>：7B–27B 的开放权重 WAM 出现了，大多是视频公司的视频底座改出来的。</p>
+<p><img alt="RoboLab-120 上的几个开放 WAM：差距要先和误差线比" src="../figures/12-landscape-2026-board.png" />
+<em>图 12-1 · 几个开放 WAM 在 RoboLab-120 上的成功率</em></p>
 <h3 id="moe-27b-2026-11-20">第二步：MoE 是什么，为什么 27B 跑得动（2026-11-20）</h3>
 <p><strong>类比：医院分诊。</strong> 医院有 20 个科室（专家），每个病人只去其中 2 个。医院整体很大，但每个病人只占用一小部分医生。</p>
 <p>MoE：一层里有很多组前馈网络（专家），每个 token 由一个小的路由器挑出少数几组来算。所以<strong>总参数</strong>很多（27B），每个 token 实际用到的<strong>激活参数</strong>少得多，推理代价按激活参数算。</p>
