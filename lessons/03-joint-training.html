@@ -17,7 +17,7 @@
 <meta name="twitter:image" content="https://wikieden.github.io/world-models-wam/og.png">
 <meta name="twitter:title" content="第 3 章 · 联合生成怎么训练：一个 loss、一个权重、一张时间表 · 世界模型与 WAM 流派">
 <meta name="twitter:description" content="联合生成的 WAM 训练时到底在优化什么？为什么动作 loss 要加大权重？没有动作的视频怎么进 loss？视频和动作的时间怎么对齐？（《世界模型与 WAM 流派》第 3 章）">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://wikieden.github.io/world-models-wam/lessons/03-joint-training.html#article","headline":"第 3 章 · 联合生成怎么训练：一个 loss、一个权重、一张时间表","url":"https://wikieden.github.io/world-models-wam/lessons/03-joint-training.html","description":"联合生成的 WAM 训练时到底在优化什么？为什么动作 loss 要加大权重？没有动作的视频怎么进 loss？视频和动作的时间怎么对齐？（《世界模型与 WAM 流派》第 3 章）","inLanguage":"zh-CN","image":"https://wikieden.github.io/world-models-wam/og.png","dateModified":"2026-12-01","author":{"@id":"https://wikieden.github.io/#person"},"publisher":{"@id":"https://wikieden.github.io/#person"},"isPartOf":{"@id":"https://wikieden.github.io/world-models-wam/#book"},"mainEntityOfPage":"https://wikieden.github.io/world-models-wam/lessons/03-joint-training.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"讲义书合集","item":"https://wikieden.github.io/ai-books/"},{"@type":"ListItem","position":2,"name":"世界模型与 WAM 流派","item":"https://wikieden.github.io/world-models-wam/"},{"@type":"ListItem","position":3,"name":"第 3 章 · 联合生成怎么训练：一个 loss、一个权重、一张时间表"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://wikieden.github.io/world-models-wam/lessons/03-joint-training.html#article","headline":"第 3 章 · 联合生成怎么训练：一个 loss、一个权重、一张时间表","url":"https://wikieden.github.io/world-models-wam/lessons/03-joint-training.html","description":"联合生成的 WAM 训练时到底在优化什么？为什么动作 loss 要加大权重？没有动作的视频怎么进 loss？视频和动作的时间怎么对齐？（《世界模型与 WAM 流派》第 3 章）","inLanguage":"zh-CN","image":"https://wikieden.github.io/world-models-wam/og.png","dateModified":"2026-12-26","author":{"@id":"https://wikieden.github.io/#person"},"publisher":{"@id":"https://wikieden.github.io/#person"},"isPartOf":{"@id":"https://wikieden.github.io/world-models-wam/#book"},"mainEntityOfPage":"https://wikieden.github.io/world-models-wam/lessons/03-joint-training.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"讲义书合集","item":"https://wikieden.github.io/ai-books/"},{"@type":"ListItem","position":2,"name":"世界模型与 WAM 流派","item":"https://wikieden.github.io/world-models-wam/"},{"@type":"ListItem","position":3,"name":"第 3 章 · 联合生成怎么训练：一个 loss、一个权重、一张时间表"}]}]}</script>
 <script>(function(){try{var d=document.documentElement,t=localStorage.getItem("ab-theme"),f=localStorage.getItem("ab-fs");if(t)d.dataset.theme=t;if(f)d.dataset.fs=f}catch(e){}})();</script>
 <style>:root{--sans:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",sans-serif;--serif:"Songti SC","Noto Serif SC","Source Han Serif SC","STSong",Georgia,serif;--mono:"SF Mono","JetBrains Mono",Menlo,Consolas,monospace}
 :root{--bg:#f7f5ef;--fg:#1c1b19;--mute:#6b665c;--line:#e2dccf;--card:#fffdf8;--acc:#a8432a;--acc2:#2b5f8a;--code:#efebe1;--quote:#f1ece0;--fs:16px}
@@ -131,7 +131,10 @@ details{border-radius:4px}
 <span class="prefs" title="字号与主题"><button type="button" data-fs-step="-1" aria-label="字号变小">A−</button><button type="button" data-fs-step="1" aria-label="字号变大">A+</button><select id="ab-theme" aria-label="主题色"><option value="">跟随系统</option><option value="light">浅色</option><option value="dark">深色</option><option value="sepia">米黄护眼</option><option value="green">豆沙绿护眼</option><option value="navy">夜蓝</option></select></span>
 </div></header>
 <div class="layout has-toc"><nav class="side" aria-label="章节"><div class="h">世界模型与 WAM 流派</div><a href="index.html">讲义目录</a><a href="01-two-questions.html"><span class="n">1</span>两个问题：做了会怎样 vs 该做什么</a><a href="02-noise-roles.html"><span class="n">2</span>加噪还是不加噪：一个网络当四种角色</a><a href="03-joint-training.html" class="cur"><span class="n">3</span>联合生成怎么训练：一个 loss、一个权重、一张时间表</a><a href="04-joint-inference.html"><span class="n">4</span>联合生成怎么推理：少走几步、丢掉视频、用现实重新锚定</a><a href="05-imagine-or-not.html"><span class="n">5</span>推理时还要想象吗：训练时想象，推理时不想象</a><a href="06-slow-fast.html"><span class="n">6</span>慢想象、快动作：视频低频、动作高频</a><a href="07-long-context.html"><span class="n">7</span>记得更久：从 6 秒到 19 秒的上下文</a><a href="08-coupling-axis.html"><span class="n">8</span>耦合强度这条轴：P1 → P2 → P3 → P4 → 纯 VLA</a><a href="09-latent-action.html"><span class="n">9</span>隐动作：用无标签视频的桥</a><a href="10-five-schools.html"><span class="n">10</span>世界模型五派：在哪个空间预测</a><a href="11-four-uses.html"><span class="n">11</span>推理的四种用法：离线想象、在线规划、直接出动作、交互模拟</a><a href="12-landscape-2026.html"><span class="n">12</span>2026 年的 WAM 版图：开源模型和榜单</a><a href="13-choose-and-frontier.html"><span class="n">13</span>选型与前沿：场景 → 流派，以及还没解决的问题</a><a href="appendix-glossary.html">附录 · 缩写与术语表</a></nav><main>
-<h1 id="3-loss">第 3 章 · 联合生成怎么训练：一个 loss、一个权重、一张时间表</h1><div class="run"><a class="btn" href="../animations/03-joint-training.html">▶ 打开本章可交互动画</a></div>
+<h1 id="3-loss">第 3 章 · 联合生成怎么训练：一个 loss、一个权重、一张时间表</h1><div class="run"><a class="btn" href="../animations/03-joint-training.html">▶ 打开本章可交互动画</a><a class="btn" href="https://colab.research.google.com/github/wikieden/world-models-wam/blob/main/code/notebooks/ch03_joint_training.ipynb" target="_blank" rel="noopener">在 Colab 运行本章代码</a><a class="btn" href="../code/notebooks/ch03_joint_training.ipynb" download>下载 notebook</a><details><summary>本地运行</summary><pre><code>git clone https://github.com/wikieden/world-models-wam
+cd world-models-wam/code/notebooks
+pip install jupyterlab torch numpy
+jupyter lab ch03_joint_training.ipynb</code></pre><p>也可以下载后直接用 VS Code 打开 .ipynb 运行。需要 GPU 的章节在 Colab 里选「代码执行程序 → 更改运行时类型 → GPU」。</p></details></div>
 <blockquote>
 <p>本章回答：联合生成的 WAM 训练时到底在优化什么？为什么动作 loss 要加大权重？没有动作的视频怎么进 loss？视频和动作的时间怎么对齐？<br />
 讲解日期：2026-11-20 · 上一章：<a href="../lessons/02-noise-roles.html">第 2 章 加噪还是不加噪</a> · 下一章：<a href="../lessons/04-joint-inference.html">第 4 章 联合生成怎么推理</a><br />
@@ -310,7 +313,69 @@ details{border-radius:4px}
 </tr>
 </tbody>
 </table>
-<p>本章无代码对照：数字都能手算。</p><nav class="pager"><a href="02-noise-roles.html">← 第 2 章 · 加噪还是不加噪：一个网络当四种角色</a><a href="04-joint-inference.html">第 4 章 · 联合生成怎么推理：少走几步、丢掉视频、用现实重新锚定 →</a></nav>
+<h3 id="_9">代码对照：把本章的数字用代码算一遍</h3>
+<blockquote>
+<p>用 Python + NumPy 把讲义里讲过的数算一遍，不算练习题。代码在仓库本地 <code>cis6280-world-models/solutions/chapter-code/ch03_joint_training.py</code>，配套测试 <code>tests/test_ch01_13.py</code>，notebook 在 <code>notebooks/ch03_joint_training.ipynb</code>。Mac 上直接能跑，不需要 GPU：</p>
+<pre><code class="language-bash">cd cis6280-world-models/solutions/chapter-code
+uv run python ch03_joint_training.py
+uv run pytest tests/test_ch01_13.py -k ch03
+</code></pre>
+</blockquote>
+<p><strong>讲义 ↔ 代码</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>讲义</th>
+<th>公式</th>
+<th>写法</th>
+<th>跑出来</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第一步 目标速度</td>
+<td><span class="arithmatex">\(\epsilon-x_0\)</span></td>
+<td><code>fm_sample(0.2, 1.0, 0.3)</code></td>
+<td>样本 0.44，速度 0.8</td>
+</tr>
+<tr>
+<td>第三步 不加权</td>
+<td><span class="arithmatex">\(N_a/(N_v+N_a)\)</span></td>
+<td><code>action_share(3000, 32)</code></td>
+<td>1.06%</td>
+</tr>
+<tr>
+<td>第三步 加权 10 倍</td>
+<td><span class="arithmatex">\(\lambda_aN_a/(N_v+\lambda_aN_a)\)</span></td>
+<td><code>action_share(3000, 32, 10)</code></td>
+<td>9.64%</td>
+</tr>
+<tr>
+<td>第五步 块长</td>
+<td>步数 ÷ 频率</td>
+<td><code>chunk_seconds(48, hz)</code></td>
+<td>30 Hz 是 1.6 s，15 Hz 是 3.2 s</td>
+</tr>
+</tbody>
+</table>
+<p><strong>关键几行</strong>：</p>
+<pre><code class="language-python">def joint_loss(err_v: np.ndarray, err_a: np.ndarray, lam_a: float, has_action: bool) -&gt; float:
+    return float((err_v**2).sum() + (lam_a * (err_a**2).sum() if has_action else 0.0))
+
+def shared_step(n_video: int, n_action: int, lam_a: float, want_v: float, want_a: float) -&gt; float:
+    w_v, w_a = n_video, lam_a * n_action
+    return (w_v * want_v + w_a * want_a) / (w_v + w_a)
+</code></pre>
+<p><strong>代码里才看得到的 2 件事</strong>：</p>
+<ul>
+<li><code>shared_step</code> 让视频和动作争同一个参数：视频想要 0，动作想要 1。不加权学出来 0.011，几乎没听动作的；λ 取 10 也只有 0.096。loss 占比有多少，说话的分量就有多少。</li>
+<li>人类视频样本的动作项不是"乘 0"，而是根本没有加进来；真实代码里两种写法都有，要小心标签是 <code>nan</code> 的情况。</li>
+</ul>
+<p><strong>自己改一改</strong>（不影响练习答案）：</p>
+<ul>
+<li>把 λ 改成 100，看动作占比到多少、共享参数偏向谁。</li>
+<li>把动作误差从 0.3 改成 0.1，看机器人样本和人类视频的 loss 差多少。</li>
+</ul><nav class="pager"><a href="02-noise-roles.html">← 第 2 章 · 加噪还是不加噪：一个网络当四种角色</a><a href="04-joint-inference.html">第 4 章 · 联合生成怎么推理：少走几步、丢掉视频、用现实重新锚定 →</a></nav>
 </main><aside class="otoc" aria-label="本页目录"><div class="h">本页</div><a href="#_1">讲解</a><a href="#_2">练习与作答记录</a><a href="#_3">口诀</a><a href="#_4">本章复习卡片</a><a href="#_5">附录 · 延伸阅读</a><div class="sep"><div class="h">在图谱里</div><a href="https://wikieden.github.io/ai-books/graph/#c:wam:03-joint-training">本章的概念和跨书链接 →</a><a href="https://wikieden.github.io/ai-books/routes/">它在哪条学习路线上 →</a></div></aside></div>
 <div class="wk-foot"><span class="wk-q">觉得有用？</span><span class="wk-gh"><a href="https://github.com/wikieden/world-models-wam" title="在 GitHub 上给 world-models-wam 点星"><img src="https://img.shields.io/github/stars/wikieden/world-models-wam?style=social&amp;label=Star" alt="Star" loading="lazy"></a><a href="https://github.com/wikieden" title="在 GitHub 上关注 wikieden"><img src="https://img.shields.io/github/followers/wikieden?style=social&amp;label=Follow" alt="Follow" loading="lazy"></a></span><a href="https://wikieden.github.io/">← 回个人主页</a></div>
 <footer>来自个人学习仓库的对话讲义，含练习作答记录。源码：<a href="https://github.com/wikieden/world-models-wam">github.com/wikieden/world-models-wam</a>。更多讲义书：<a href="https://wikieden.github.io/ai-books/">Physical AI 0-1-♾️（合集）</a><br>联系与合作：<a href="mailto:wikieden@gmail.com">wikieden@gmail.com</a>（讲义勘误与建议、课程 / 企业内训、内容合作与转载授权）· 赞助请发邮件联系</footer>
